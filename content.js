@@ -66,7 +66,7 @@
       },
       {
         label: 'Kledingscan',
-        intro: 'Hosea staat erom bekend dat zijn kleding vaak binnenstebuiten zit. Of andersom.',
+        intro: 'Jij staat erom bekend dat je kleding vaak binnenstebuiten zit. Of andersom.',
         lines: [
           'Scannen…', 'Scannen…', 'Het labeltje zit weer aan de buitenkant.',
           'Label binnenstebuiten: dat is typisch Hosea. Het is dus zeer aannemelijk dat jij het echt bent ✔'
@@ -92,7 +92,6 @@
           { text: 'Toon 3: er gaat een zakje chips open in de keuken.', sound: 'chips', ask: 'Gehoord?', yes: 'METEEN gehoord ✔✔✔ Zoals verwacht.', no: 'Ik geloof je niet. Niemand mist dit geluid.' },
           { text: 'Toon 4: "Hosea, wil je je kamer opruimen?"', blocked: true }
         ],
-        blockedNote: 'Antwoordknoppen tijdelijk buiten werking…',
         result: { text: 'Geen reactie gedetecteerd', error: true },
         joke: 'Conclusie: Hosea\'s oren werken perfect. Ze hebben alleen een ingebouwd filter. Ook zonder koptelefoon.'
       },
@@ -243,18 +242,18 @@
       { q: 'Dwight noemt zichzelf graag "Assistant Regional Manager". Wat is volgens Michael Scott zijn échte functie bij Dunder Mifflin?', options: ['Regional Manager', 'Assistant to the Regional Manager', 'Hoofd Bietenafdeling', 'Stagiair'], answer: 1, remarkWrong: 'Michael zou zeggen: ASSISTANT TO THE Regional Manager!' },
       { type: 'talk', q: 'Leg in 15 seconden uit waarom jij iedereen in huis altijd laat schrikken. Zoals die keer dat je onder iemands bed lag…', seconds: 15, options: ['', ''], answer: 0,
         reply: 'Ik snap je antwoord, maar het is niet goed. Sterker nog: het is nooit goed om je familieleden zo te laten schrikken.' },
-      { q: 'Hoeveel uur zit Hosea gemiddeld op een schooldag in de klas?', options: ['8 uur', '6 uur', 'Ongeveer 1: het 4e uur beginnen, het 5e uur weer thuis', '12 uur, hij is een echte nerd'], answer: 2 },
-      { q: 'Je fietst achter Hosea. Wat is verstandig?', options: ['Gewoon volgen', 'Ruim afstand houden: hij gaat zomaar van 40 naar 3 km/u', 'Inhalen', 'Hem duwen'], answer: 1, remarkWrong: 'Au. Je bent net tegen zijn achterwiel gebotst.' },
-      { q: 'Wat hoort het hele huis als Hosea de trap op gaat?', options: ['Niets, hij sluipt als een ninja', 'Een kudde olifanten', 'Zachte pianomuziek', 'Een fluistering'], answer: 1 },
-      { q: 'Papa roept: "ETEN!" Wat doet Hosea?', options: ['Komt meteen naar beneden', 'Niets: hij heeft zijn koptelefoon op', 'Roept "ik kom!" en komt een uur later', 'Dekt alvast de tafel'], answer: 1, remarkWrong: 'Wat zei je? Sorry, de Sint had zijn koptelefoon op.' },
-      { q: 'Hosea ligt ineens op de grond. Wat is er aan de hand?', options: ['Paniek! Bel 112!', 'Niets bijzonders, gewoon een dinsdag', 'Hij doet yoga', 'Hij zoekt een pepernoot'], answer: 1 },
+      { q: 'Hoeveel uur zit jij gemiddeld op een schooldag in de klas?', options: ['8 uur', '6 uur', 'Ongeveer 1: het 4e uur beginnen, het 5e uur weer thuis', '12 uur, ik ben een echte nerd'], answer: 2 },
+      { q: 'Wat moeten mensen doen als ze achter jou fietsen?', options: ['Gewoon volgen', 'Ruim afstand houden: ik ga zomaar van 40 naar 3 km/u', 'Mij inhalen', 'Mij een duwtje geven'], answer: 1, remarkWrong: 'Au. Dan knallen ze straks tegen jouw achterwiel.' },
+      { q: 'Wat hoort het hele huis als jij de trap op gaat?', options: ['Niets, ik sluip als een ninja', 'Een kudde olifanten', 'Zachte pianomuziek', 'Een fluistering'], answer: 1 },
+      { q: 'Papa roept: "ETEN!" Wat doe jij meestal?', options: ['Ik kom meteen naar beneden', 'Niets: ik heb mijn koptelefoon op', 'Ik roep "ik kom!" en kom een uur later', 'Ik dek alvast de tafel'], answer: 1, remarkWrong: 'Wat zei je? Sorry, de Sint had zijn koptelefoon op.' },
+      { q: 'Jij ligt ineens op de grond. Wat is er aan de hand?', options: ['Paniek! Bel 112!', 'Niets bijzonders, gewoon een dinsdag', 'Ik doe yoga', 'Ik zoek een pepernoot'], answer: 1 },
       { q: 'Bij welk bedrijf werken Michael Scott en Dwight Schrute in The Office?', options: ['Dunder Mifflin', 'Pepernoot BV', 'Paper Planet', 'Sint & Co'], answer: 0 },
       { q: 'Wat verbouwt Dwight Schrute op zijn boerderij in The Office?', options: ['Tulpen', 'Bieten', 'Pepernoten', 'Avocado\'s'], answer: 1, remarkWrong: 'Fout. Dwight is teleurgesteld. FALSE.' },
       { q: 'Wat roept Michael Scott in The Office na bijna elke dubbelzinnige zin?', options: ['"Bears. Beets. Battlestar Galactica."', '"That\'s what she said!"', '"Sinterklaas kapoentje!"', '"I declare bankruptcy!"'], answer: 1 },
-      { q: 'Hosea vraagt een AI om zijn kapsel te beschrijven. Wat antwoordt de AI?', options: ['"Strak en verzorgd."', '"ERROR: te veel chaos om te analyseren."', '"Kaal."', '"Precies zoals de Sint."'], answer: 1 },
+      { q: 'Je vraagt een AI om jouw kapsel te beschrijven. Wat antwoordt de AI?', options: ['"Strak en verzorgd."', '"ERROR: te veel chaos om te analyseren."', '"Kaal."', '"Precies zoals de Sint."'], answer: 1 },
       { q: 'Hitster-vraag! In welk jaar kwam "Billie Jean" van Michael Jackson uit?', options: ['1979', '1983', '1492, samen met Columbus', '2025'], answer: 1, remarkWrong: 'Au. Als Hitster-bouwer had je dit moeten weten: 1983!' },
       { q: 'Waar staat de A van H.O.S.E.A. voor?', options: ['Artificiële intelligentie', 'Appelflap', 'Amerigo', 'Aardbeving (de trap)'], answer: 0 },
-      { q: 'Hosea staart al tien minuten uit het raam. Wat doet hij?', options: ['Nadenken over zijn volgende AI-app', 'Wachten op de stoomboot', 'Dromen', 'Alle drie tegelijk'], answer: 3 },
+      { q: 'Je staart al tien minuten uit het raam. Wat ben je aan het doen?', options: ['Nadenken over mijn volgende AI-app', 'Wachten op de stoomboot', 'Dromen', 'Alle drie tegelijk'], answer: 3 },
       { q: 'Welke danspas maakte Michael Jackson wereldberoemd?', options: ['De pepernotenshuffle', 'De moonwalk', 'De Sint-twist', 'De Hosea-val'], answer: 1 }
     ],
     wrongRemarks: [

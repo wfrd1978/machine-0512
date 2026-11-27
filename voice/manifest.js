@@ -150,174 +150,169 @@
 47.39,
 3.387
 ],
-"Hosea staat erom bekend dat zijn kleding vaak binnenstebuiten zit. Of andersom.": [
+"Jij staat erom bekend dat je kleding vaak binnenstebuiten zit. Of andersom.": [
 1,
 51.078,
-4.494
+4.205
 ],
 "Scannen…": [
 1,
-55.872,
+55.583,
 0.477
 ],
 "Het labeltje zit weer aan de buitenkant.": [
 1,
-56.649,
+56.36,
 1.997
 ],
 "Label binnenstebuiten: dat is typisch Hosea. Het is dus zeer aannemelijk dat jij het echt bent ✔": [
 1,
-58.946,
+58.657,
 5.308
 ],
 "BINNENSTEBUITEN ✔": [
 1,
-64.554,
+64.265,
 0.915
 ],
 "De mode-AI noemt het \"een statement\".": [
 1,
-65.769,
+65.48,
 2.075
 ],
 "Om vast te kunnen stellen of jij écht Hosea bent: loop naar de eerste verdieping en kom weer terug. Druk op de knop als je terug bent.": [
 1,
-68.144,
+67.855,
 7.013
 ],
 "Er is iets gemeten… 4,2 op de schaal van Richter!": [
 1,
-75.457,
+75.168,
 3.218
 ],
 "Identiteit van Hosea bevestigd ✔": [
 1,
-78.976,
+78.686,
 1.918
 ],
 "Aardbeving gedetecteerd! …O nee, het was gewoon Hosea op de trap.": [
 1,
-81.193,
+80.904,
 3.927
 ],
 "Koptelefoon zoeken… NIET GEVONDEN 😮 Unieke kans: tijd voor een gehoortest. Jij antwoordt zelf.": [
 1,
-85.42,
+85.131,
 5.222
 ],
 "Geen reactie gedetecteerd": [
 1,
-90.942,
+90.653,
 1.626
 ],
 "Toon 1: een hoge piep.": [
 1,
-92.868,
+92.579,
 1.46
 ],
 "Hoorde je hem?": [
 1,
-94.629,
+94.339,
 0.708
 ],
 "Gehoord ✔ Uitstekend.": [
 1,
-95.637,
+95.348,
 1.162
 ],
 "Niet gehoord? Zet je geluid eens harder.": [
 1,
-97.099,
+96.81,
 2.208
 ],
 "Toon 2: een héél zachte piep.": [
 1,
-99.607,
+99.318,
 1.716
 ],
 "En deze?": [
 1,
-101.623,
+101.334,
 0.467
 ],
 "Gehoord ✔ Wat een oren!": [
 1,
-102.39,
+102.101,
 1.046
 ],
 "Klopt, die was ook erg zacht.": [
 1,
-103.735,
+103.446,
 1.646
 ],
 "Toon 3: er gaat een zakje chips open in de keuken.": [
 1,
-105.681,
+105.392,
 2.865
 ],
 "Gehoord?": [
 1,
-108.846,
+108.557,
 0.5
 ],
 "METEEN gehoord ✔✔✔ Zoals verwacht.": [
 1,
-109.646,
+109.357,
 1.43
 ],
 "Ik geloof je niet. Niemand mist dit geluid.": [
 1,
-111.376,
+111.087,
 2.312
 ],
 "Toon 4: \"Hosea, wil je je kamer opruimen?\"": [
 1,
-113.988,
+113.699,
 2.76
-],
-"Antwoordknoppen tijdelijk buiten werking…": [
-1,
-117.049,
-2.023
 ],
 "Conclusie: Hosea's oren werken perfect. Ze hebben alleen een ingebouwd filter. Ook zonder koptelefoon.": [
 1,
-119.371,
+116.76,
 6.035
 ],
 "Laatste meting. Vertel mij: welke app heb jij het laatst gebouwd? Je krijgt 15 seconden. Ik luister mee.": [
 1,
-125.706,
+123.095,
 6.493
 ],
 "LEGENDARISCH": [
 1,
-132.499,
+129.887,
 0.792
 ],
 "Spraak analyseren…": [
 1,
-133.591,
+130.979,
 1.209
 ],
 "Innovatie meten…": [
 1,
-135.099,
+132.488,
 1.128
 ],
 "Vergelijken met Silicon Valley…": [
 1,
-136.527,
+133.916,
 1.476
 ],
 "WAUW. Wat een app! Dat zijn er inmiddels al twee: eerst je toonsoort-app, en nu dit. Sinterklaas is diep onder de indruk en wil je aannemen als Hoofd-ICT-Piet.": [
 1,
-138.303,
+135.692,
 9.092
 ],
 "Arbeidsvoorwaarden: onbeperkt pepernoten en een eigen kantoor op de stoomboot.": [
 1,
-147.695,
+145.084,
 4.322
 ],
 "Mijn muziek-AI heeft een paar topnummers \"samengevat\". Het ging een béétje mis. Draai aan het rad en raad welk nummer het is!": [
@@ -795,144 +790,144 @@
 39.047,
 6.399
 ],
-"Hoeveel uur zit Hosea gemiddeld op een schooldag in de klas?": [
+"Hoeveel uur zit jij gemiddeld op een schooldag in de klas?": [
 6,
 45.746,
-2.978
+2.757
 ],
-"Je fietst achter Hosea. Wat is verstandig?": [
+"Wat moeten mensen doen als ze achter jou fietsen?": [
 6,
-49.023,
-2.533
+48.803,
+2.416
 ],
-"Au. Je bent net tegen zijn achterwiel gebotst.": [
+"Au. Dan knallen ze straks tegen jouw achterwiel.": [
 6,
-51.856,
-2.486
+51.519,
+2.591
 ],
-"Wat hoort het hele huis als Hosea de trap op gaat?": [
+"Wat hoort het hele huis als jij de trap op gaat?": [
 6,
-54.643,
-2.614
+54.41,
+2.393
 ],
-"Papa roept: \"ETEN!\" Wat doet Hosea?": [
+"Papa roept: \"ETEN!\" Wat doe jij meestal?": [
 6,
-57.556,
-1.978
+57.103,
+2.198
 ],
 "Wat zei je? Sorry, de Sint had zijn koptelefoon op.": [
 6,
-59.834,
+59.601,
 3.09
 ],
-"Hosea ligt ineens op de grond. Wat is er aan de hand?": [
+"Jij ligt ineens op de grond. Wat is er aan de hand?": [
 6,
-63.224,
-3.008
+62.991,
+2.789
 ],
 "Bij welk bedrijf werken Michael Scott en Dwight Schrute in The Office?": [
 6,
-66.531,
+66.079,
 3.527
 ],
 "Wat verbouwt Dwight Schrute op zijn boerderij in The Office?": [
 6,
-70.358,
+69.906,
 2.892
 ],
 "Fout. Dwight is teleurgesteld. FALSE.": [
 6,
-73.55,
+73.098,
 2.463
 ],
 "Wat roept Michael Scott in The Office na bijna elke dubbelzinnige zin?": [
 6,
-76.313,
+75.861,
 3.589
 ],
-"Hosea vraagt een AI om zijn kapsel te beschrijven. Wat antwoordt de AI?": [
+"Je vraagt een AI om jouw kapsel te beschrijven. Wat antwoordt de AI?": [
 6,
-80.202,
-4.018
+79.75,
+3.624
 ],
 "Hitster-vraag! In welk jaar kwam \"Billie Jean\" van Michael Jackson uit?": [
 6,
-84.52,
+83.674,
 3.627
 ],
 "Au. Als Hitster-bouwer had je dit moeten weten: 1983!": [
 6,
-88.447,
+87.601,
 4.205
 ],
 "Waar staat de A van H.O.S.E.A. voor?": [
 6,
-92.952,
+92.106,
 1.65
 ],
-"Hosea staart al tien minuten uit het raam. Wat doet hij?": [
+"Je staart al tien minuten uit het raam. Wat ben je aan het doen?": [
 6,
-94.901,
-3.008
+94.055,
+2.928
 ],
 "Welke danspas maakte Michael Jackson wereldberoemd?": [
 6,
-98.209,
+97.283,
 2.741
 ],
 "Zelfs ChatGPT wist dit…": [
 6,
-101.251,
+100.324,
 1.778
 ],
 "Had je je koptelefoon op?": [
 6,
-103.329,
+102.402,
 1.429
 ],
 "Was je aan het dromen?": [
 6,
-105.058,
+104.131,
 1.046
 ],
 "Fout! Maar geen paniek: de Sint valt ook weleens van zijn paard. (Net als jij van je fiets.)": [
 6,
-106.404,
+105.478,
 5.168
 ],
 "H.O.S.E.A. is teleurgesteld. Een beetje. Héél even.": [
 6,
-111.872,
+110.946,
 2.845
 ],
 "Bijna! (Nee hoor, helemaal niet.)": [
 6,
-115.017,
+114.091,
 2.041
 ],
 "Correct! 🔓": [
 6,
-117.358,
+116.432,
 0.404
 ],
 "Goed zo! Weer een slot open.": [
 6,
-118.062,
+117.136,
 1.823
 ],
 "Ja! Je AI-brein werkt.": [
 6,
-120.185,
+119.259,
 1.662
 ],
 "Klopt! De kluis kraakt al…": [
 6,
-122.147,
+121.221,
 1.553
 ],
 "Raak! 🎯": [
 6,
-124.0,
+123.074,
 0.339
 ],
 "H.O.S.E.A. denkt nog even na of jij dit jaar wel echt cadeautjes hebt verdiend…": [

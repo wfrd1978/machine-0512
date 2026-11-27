@@ -138,7 +138,7 @@
     stationName.textContent = (i + 1) + '/' + STATIONS.length + ' · ' + NAMES[i];
   }
   function go(i) {
-    if (i > 0) S.unlock(); // hervat geluid, bv. na terugkomst uit Spotify
+    if (i > 0) { S.unlock(); fullscreen(); } // hervat geluid, bv. na terugkomst uit Spotify
     if (S.stop) S.stop(); // muziek en stem stoppen als je doorgaat
     token++;
     busy(false);
@@ -179,6 +179,17 @@
   }
 
   /* ---------- STATION 0: opstarten ---------- */
+  // Volledig scherm: de adresbalk verdwijnt (werkt op Android/Chrome; iPhone ondersteunt dit niet).
+  function fullscreen() {
+    try {
+      var d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen;
+      if (f && !(document.fullscreenElement || document.webkitFullscreenElement)) {
+        var r = f.call(d, { navigationUI: 'hide' });
+        if (r && r.catch) r.catch(function () { /* niet toegestaan: gewoon doorgaan */ });
+      }
+    } catch (e) { /* stil */ }
+  }
+
   // Allereerst: scherm op de tv. Pas daarna verschijnt de startknop.
   var castDone = false;
   function renderBoot(sec, done, t) {
@@ -187,7 +198,7 @@
     var card = el('div', 'card');
     card.appendChild(txt('p', 'lead', U.bootStart));
     var start = button('▶ START DE MACHINE', 'huge pulse', async function () {
-      S.unlock(); S.beep(880, 120);
+      fullscreen(); S.unlock(); S.beep(880, 120);
       S.preloadVoice(0); S.preloadVoice(1);
       start.remove(); hint.remove();
       busy(true);
@@ -264,10 +275,10 @@
     var ol = el('ol', 'cast-steps');
     U.castHow.forEach(function (x) { ol.appendChild(txt('li', '', x)); });
     card.appendChild(ol);
-    card.appendChild(button(U.castFirstDone, 'huge', function () { S.unlock(); S.beep(880, 120); next(); }));
+    card.appendChild(button(U.castFirstDone, 'huge', function () { fullscreen(); S.unlock(); S.beep(880, 120); next(); }));
     var skip = txt('button', 'link-btn', U.castFirstSkip);
     skip.type = 'button';
-    skip.addEventListener('click', function () { S.unlock(); next(); });
+    skip.addEventListener('click', function () { fullscreen(); S.unlock(); next(); });
     card.appendChild(skip);
     sec.appendChild(card);
   }
@@ -412,11 +423,8 @@
           row2.appendChild(txt('button', 'btn secondary', '🤷 Wat zei je?'));
           Array.prototype.forEach.call(row2.children, function (b) { b.disabled = true; b.type = 'button'; });
           log.appendChild(row2);
-          var note = txt('div', 'scan-line dim', s.blockedNote);
-          log.appendChild(note);
-          scrollTo(note);
-          await say(s.blockedNote, note);
-          await wait(2500);
+          scrollTo(row2);
+          await wait(4000);   // knoppen staan er, maar doen niets
           continue;
         }
         if (st.sound) { await wait(400); S.testSound(st.sound); await wait(1500); }
@@ -654,11 +662,14 @@
       if (!drag) return;
       var sm = drag.samples, first = sm[0], last = sm[sm.length - 1];
       var v = (last.a - first.a) / Math.max(16, last.t - first.t); // graden per ms
+      var total = rot - drag.base, moved = drag.moved;
       drag = null;
       void svg.getBoundingClientRect();
       svg.style.transition = '';
-      if (Math.abs(v) > 0.25) spin(v > 0 ? 1 : -1, Math.abs(v));
-      else hintLine.textContent = '💪 Harder! Geef hem een echte zwiep.';
+      // Elke echte zwaai laat het rad doordraaien; alleen een klein tikje niet.
+      if (moved < 12) { hintLine.textContent = '👆 Pak het rad vast en geef het een zwaai!'; return; }
+      var dir = Math.abs(v) > 0.05 ? (v > 0 ? 1 : -1) : (total >= 0 ? 1 : -1);
+      spin(dir, Math.max(0.6, Math.abs(v)));
     }
     wrap.addEventListener('pointerup', release);
     wrap.addEventListener('pointercancel', release);
