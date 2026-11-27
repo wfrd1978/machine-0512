@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tests</title>
+<style>body{font:14px monospace;background:#111;color:#ddd;padding:16px}.ok{color:#39ff14}.fail{color:#ff4d4d}</style>
+</head>
+<body>
+<h1 id="summary">…</h1>
+<ul id="list"></ul>
+<script src="content.js"></script>
+<script src="engine.js"></script>
+<script src="sfx.js"></script>
+<script src="voice/manifest.js"></script>
+<script src="specs.js"></script>
+<script>
+  var pass = 0, fail = 0, list = document.getElementById('list');
+  HOSEA_SPECS(window.HOSEA || {}, function (name, ok) {
+    ok ? pass++ : fail++;
+    var li = document.createElement('li');
+    li.className = ok ? 'ok' : 'fail';
+    li.textContent = (ok ? '✔ ' : '✘ ') + name;
+    list.appendChild(li);
+  });
+  document.getElementById('summary').textContent = (fail ? 'FAILED ' : 'PASS ') + pass + '/' + (pass + fail);
+</script>
+</body>
+</html>

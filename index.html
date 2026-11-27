@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0d0b24">
+<title>H.O.S.E.A.</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Achtergrond: nachtlucht boven de daken -->
+<div class="sky" aria-hidden="true">
+  <div class="stars s1"></div><div class="stars s2"></div>
+  <div class="moon"></div>
+  <svg class="roofs" viewBox="0 0 400 110" preserveAspectRatio="xMidYMax slice">
+    <path class="roof-far" d="M0 70 L30 52 L60 70 L60 62 L95 40 L130 62 L130 58 L160 44 L190 58 L220 36 L250 58 L250 64 L285 46 L320 64 L350 50 L380 66 L400 58 V110 H0Z"/>
+    <path class="roof-near" d="M0 84 L40 64 L80 84 L80 78 L84 78 L84 66 L94 66 L94 80 L118 70 L150 86 L150 80 L190 58 L230 80 L230 74 L236 74 L236 62 L246 62 L246 78 L270 68 L310 88 L310 80 L350 62 L390 82 L400 78 V110 H0Z"/>
+    <g class="windows">
+      <rect x="52" y="90" width="7" height="9" rx="1"/><rect x="176" y="84" width="7" height="9" rx="1"/>
+      <rect x="196" y="84" width="7" height="9" rx="1"/><rect x="330" y="88" width="7" height="9" rx="1"/>
+    </g>
+    <!-- Sint te paard op het dak -->
+    <g class="rider" transform="translate(268 51) scale(.55)">
+      <path d="M2 30 C6 22 16 20 24 22 L34 14 L38 16 L32 26 C36 30 36 36 34 40 L32 52 L28 52 L29 40 L14 40 L12 52 L8 52 L9 38 C4 36 1 34 2 30Z"/>
+      <path d="M16 22 L16 8 L20 2 L24 8 L24 22Z"/>
+    </g>
+  </svg>
+</div>
+
+<header class="top">
+  <div class="bar">
+    <div class="avatar-slot" id="avatarTop"></div>
+    <div class="brand">
+      <h1>H.O.S.E.A.</h1>
+      <div class="station-name" id="stationName">Sint-machine</div>
+    </div>
+    <button type="button" id="cast" class="mute" aria-label="Op de tv kijken">📺</button>
+    <button type="button" id="mute" class="mute" aria-pressed="false" aria-label="Stem van H.O.S.E.A. aan of uit">
+      <span class="mute-on">🔊</span><span class="mute-off">🔇</span>
+    </button>
+  </div>
+  <ol id="progress" class="progress" aria-label="Voortgang"></ol>
+</header>
+
+<main id="stage" class="stage" aria-live="polite"></main>
+
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<!-- Gedeelde kleurverlopen voor de robot-Sint -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gMitre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4a5e"/><stop offset="1" stop-color="#a3122a"/></linearGradient>
+    <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a0"/><stop offset=".5" stop-color="#f5c542"/><stop offset="1" stop-color="#c98a10"/></linearGradient>
+    <linearGradient id="gHead" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef1f8"/><stop offset=".55" stop-color="#aab2c4"/><stop offset="1" stop-color="#6d7488"/></linearGradient>
+    <radialGradient id="gEye"><stop offset="0" stop-color="#e9fff4"/><stop offset=".45" stop-color="#46ffa0"/><stop offset="1" stop-color="#0c7a48"/></radialGradient>
+  </defs>
+</svg>
+
+<script src="content.js"></script>
+<script src="engine.js"></script>
+<script src="sfx.js"></script>
+<script src="voice/manifest.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
